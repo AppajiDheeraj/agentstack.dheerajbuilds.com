@@ -18,6 +18,11 @@ export const metadata: Metadata = {
   authors: [{ name: "Dheeraj", url: "https://x.com/AppajiDheeraj" }],
   creator: "Dheeraj",
   alternates: { canonical: "/" },
+  icons: {
+    icon: [{ url: "/icon.png", type: "image/png", sizes: "64x64" }],
+    apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
+    other: [{ rel: "mask-icon", url: "/safari-pinned-tab.svg", color: "#3b5bff" }],
+  },
   openGraph: {
     type: "website",
     url: "/",
@@ -25,13 +30,20 @@ export const metadata: Metadata = {
     title: "AI Engineering Tools: 200+ Agents, Models & Frameworks",
     description:
       "A curated directory of 200+ tools for building, shipping, and operating modern AI products.",
+    images: [{
+      url: "/social-card.png",
+      width: 1200,
+      height: 630,
+      alt: "AgentStack — AI Engineering Tools",
+    }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "AI Engineering Tools: 200+ Agents, Models & Frameworks",
     description:
       "A curated directory of 200+ tools for building, shipping, and operating modern AI products.",
     creator: "@AppajiDheeraj",
+    images: ["/social-card.png"],
   },
 };
 
