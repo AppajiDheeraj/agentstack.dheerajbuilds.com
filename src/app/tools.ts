@@ -13,6 +13,7 @@ export const categories = [
       [
         ["OpenClaw", "https://openclaw.ai/"],
         ["Hermes Agent · Nous Research", "https://nousresearch.net/hermes-agent/"],
+        ["Buzz", "https://github.com/block/buzz"],
         ["Strawberry", "https://strawberrybrowser.com"],
         ["CowAgent", "https://github.com/zhayujie/CowAgent"],
         ["Onyx", "https://onyx.app"],
@@ -33,7 +34,7 @@ export const categories = [
         ["Claude Code", "https://claude.com/product/claude-code"],
         ["Prime Agent", "https://github.com/PrimeIntellect-ai/prime-agent"],
         ["OpenCode", "https://opencode.ai/"],
-        ["Pi", "https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent"],
+        ["Pi", "https://pi.dev"],
         ["Cline", "https://cline.bot/"],
         ["Cursor", "https://www.cursor.com/"],
       ],
@@ -51,11 +52,14 @@ export const categories = [
     title: "Agent OS",
     columns: [
       [
+        ["Cloudflare OS", "https://github.com/cloudflare/cloudflare-os"],
+        ["MindsHub", "https://github.com/mindsdb/mindshub"],
         ["Olares", "https://www.olares.com"],
         ["Agent OS", "https://buildermethods.com/agent-os"],
         ["GBrain", "https://github.com/garrytan/gbrain"],
         ["AgentOS · iii", "https://github.com/iii-experimental/agentos"],
         ["AgentOS · Framers", "https://github.com/framerslab/agentos"],
+        ["Alook", "https://github.com/alookai/alook"],
       ]
     ]
   },
@@ -76,6 +80,7 @@ export const categories = [
         ["Agent Lightning", "https://github.com/microsoft/agent-lightning"],
         ["Agency Agents", "https://github.com/msitarzewski/agency-agents"],
         ["Atlas Agents", "https://github.com/agulli/atlas-agents"],
+        ["iii", "https://github.com/iii-hq/iii"],
       ],
     ],
   },
@@ -173,6 +178,7 @@ export const categories = [
     columns: [[
       ["Model Context Protocol", "https://modelcontextprotocol.io/"],
       ["Agent2Agent Protocol", "https://a2a-protocol.org/latest/"],
+      ["Metorial", "https://metorial.com/"],
     ]],
   },
   {
@@ -287,25 +293,6 @@ export const categories = [
     ],
   },
   {
-    title: "Agent Builders, Connectors & Workspaces",
-    wide: true,
-    columns: [
-      [
-        ["Coze Studio", "https://www.coze.com/"],
-        ["MindsHub", "https://github.com/mindsdb/mindshub"],
-        ["Metorial", "https://metorial.com/"],
-        ["InsForge", "https://github.com/InsForge/InsForge"],
-        ["iii", "https://github.com/iii-hq/iii"],
-      ],
-      [
-        ["Buzz · human-agent workspace", "https://github.com/block/buzz"],
-        ["Alook · rooms for people and agents", "https://github.com/alookai/alook"],
-        ["Cloudflare OS", "https://github.com/cloudflare/cloudflare-os"],
-        ["Cloudflare OS Starter", "https://github.com/cloudflare/cloudflare-os-starter"],
-      ],
-    ],
-  },
-  {
     title: "Design, Whiteboarding & Productivity",
     columns: [
       [
@@ -325,14 +312,12 @@ export const categories = [
     title: "General Developer Tools",
     columns: [
       [
+        ["InsForge", "https://github.com/InsForge/InsForge"],
         ["Dependabot", "https://github.com/features/security/software-supply-chain"],
         ["Renovate", "https://www.mend.io/renovate/"],
         ["Imgbot", "https://github.com/marketplace/imgbot"],
         ["GitIngest", "https://gitingest.com/"],
-      ],
-      [
         ["DeepWiki", "https://deepwiki.com/"],
-        ["Repomix", "https://repomix.com/"],
         ["Mintlify", "https://mintlify.com/"],
         ["Docusaurus", "https://docusaurus.io/"],
       ],
