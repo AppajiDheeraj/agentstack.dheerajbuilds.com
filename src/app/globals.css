@@ -1,26 +1,335 @@
-@import "tailwindcss";
-
 :root {
-  --background: #ffffff;
+  --speed: 250ms;
+  --curve: cubic-bezier(0, 0.55, 0.45, 1);
+  --background: #fff;
   --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --text-opacity: 75%;
+  color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
+  :root:not([data-theme]) {
+    --background: #000;
     --foreground: #ededed;
+    --text-opacity: 60%;
+    color-scheme: dark;
   }
 }
 
+:root[data-theme="dark"] {
+  --background: #000;
+  --foreground: #ededed;
+  --text-opacity: 60%;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  text-wrap: pretty;
+  transition: color var(--speed) var(--curve);
+}
+
+html,
 body {
-  background: var(--background);
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
   color: var(--foreground);
+  background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--speed) var(--curve), color var(--speed) var(--curve);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  --padding-x: 1.618em;
+  --padding-y: 1.618em;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--padding-y);
+  max-width: 60rem;
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: var(--padding-y) var(--padding-x);
+  font-family: var(--font-geist-sans);
+}
+
+.header {
+  margin-top: var(--padding-y);
+}
+
+.header h1 {
+  margin-bottom: 0.45rem;
+  font-size: 2em;
+  font-weight: 600;
+}
+
+.header p,
+.footer {
+  color: color-mix(in srgb, var(--foreground) var(--text-opacity), transparent);
+  font-size: 0.875em;
+  font-weight: 400;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr));
+  gap: calc(var(--padding-y) * 2) calc(var(--padding-x) * 2);
+  width: 100%;
+  padding: calc(var(--padding-y) * 2) 0;
+}
+
+.category {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.category::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--padding-y) + 1px) calc(-1 * var(--padding-x)) calc(-1 * var(--padding-y));
+  z-index: -1;
+  outline: 1px solid color-mix(in srgb, var(--foreground) 8%, var(--background));
+  background: var(--background);
+  pointer-events: none;
+  transition: background var(--speed) var(--curve), outline var(--speed) var(--curve);
+}
+
+.category[data-wide] {
+  display: grid;
+  grid-column: span 2;
+  grid-template-columns: subgrid;
+  grid-template-rows: min-content auto;
+}
+
+.category[data-wide] h2 {
+  grid-column: 1 / -1;
+}
+
+.category h2 {
+  margin-bottom: calc(var(--padding-y) * 0.5);
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.tool {
+  display: flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.225rem 0;
+  color: color-mix(in srgb, var(--foreground) var(--text-opacity), transparent);
+  font-size: 0.875em;
+  font-weight: 400;
+  text-decoration: underline color-mix(in srgb, currentcolor 20%, transparent);
+}
+
+.favicon {
+  position: relative;
+  width: 1rem;
+  height: 1rem;
+  overflow: hidden;
+  border-radius: 0.2rem;
+  flex-shrink: 0;
+}
+
+.favicon img,
+.favicon svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.favicon svg {
+  opacity: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.footer {
+  display: flex;
+  flex-flow: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: var(--padding-y);
+}
+
+.copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 1em;
+}
+
+.copy > * {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.curator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  line-height: 1;
+  text-decoration: underline color-mix(in srgb, currentcolor 20%, transparent);
+}
+
+.theme-toggle {
+  position: relative;
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--foreground) 14%, transparent);
+  border-radius: 50%;
+  padding: 0;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+}
+
+.theme-toggle svg {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: opacity var(--speed) var(--curve), transform var(--speed) var(--curve);
+}
+
+.theme-toggle .sun {
+  opacity: 0;
+  transform: scale(0.65) rotate(-30deg);
+}
+
+.theme-toggle .moon {
+  opacity: 1;
+  transform: scale(1) rotate(0);
+}
+
+:root[data-theme="dark"] .theme-toggle .sun {
+  opacity: 1;
+  transform: scale(1) rotate(0);
+}
+
+:root[data-theme="dark"] .theme-toggle .moon {
+  opacity: 0;
+  transform: scale(0.65) rotate(30deg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-toggle .sun {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+
+  :root:not([data-theme]) .theme-toggle .moon {
+    opacity: 0;
+    transform: scale(0.65) rotate(30deg);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tool:hover,
+  .tool:hover * {
+    transition: none !important;
+  }
+
+  .tool:hover {
+    color: var(--foreground);
+    text-decoration: underline;
+  }
+
+  .tool:hover .favicon img {
+    opacity: 0;
+  }
+
+  .tool:hover .favicon svg {
+    opacity: 1;
+  }
+
+  .theme-toggle:hover {
+    color: var(--foreground);
+    border-color: color-mix(in srgb, var(--foreground) 30%, transparent);
+  }
+
+  .curator:hover {
+    color: var(--foreground);
+  }
+
+  .curator:hover .favicon img {
+    opacity: 0;
+  }
+
+  .curator:hover .favicon svg {
+    opacity: 1;
+  }
+}
+
+@media (pointer: coarse) {
+  .tool {
+    min-height: 44px;
+  }
+
+  .grid {
+    padding-bottom: var(--padding-y);
+  }
+
+  .copy > *,
+  .theme-toggle {
+    min-height: 44px;
+  }
+
+  .theme-toggle {
+    min-width: 44px;
+  }
+
+  .footer {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 32rem) {
+  .category[data-wide] {
+    display: flex;
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .copy,
+  .footer {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+
+  .copy {
+    align-items: flex-start;
+  }
 }
