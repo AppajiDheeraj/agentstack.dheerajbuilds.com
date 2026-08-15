@@ -33,8 +33,8 @@ export default function Home() {
   return (
     <div className="page">
       <header className="header">
-        <h1>Design Engineer Tools</h1>
-        <p>A list of useful tools for web-focused design engineers.</p>
+        <h1>AI Engineering Tools</h1>
+        <p>A curated directory of tools for building with AI.</p>
       </header>
 
       <main className="grid">

@@ -9,7 +9,6 @@ type Category = {
 export const categories = [
   {
     title: "AI Agents",
-    wide: true,
     columns: [
       [
         ["OpenClaw", "https://openclaw.ai/"],
@@ -50,7 +49,6 @@ export const categories = [
   },
   {
     title: "Agent OS",
-    wide: true,
     columns: [
       [
         ["Olares", "https://www.olares.com"],
@@ -63,7 +61,6 @@ export const categories = [
   },
   {
     title: "Agent Harnesses & Orchestration",
-    wide: true,
     columns: [
       [
         ["DeepSeek Harness", "https://github.com/deepseek-ai/deepseek-harness"],
@@ -180,7 +177,6 @@ export const categories = [
   },
   {
     title: "Document Parsing, OCR & Retrieval",
-    wide: true,
     columns: [
       [
         ["LlamaIndex", "https://www.llamaindex.ai/"],
@@ -198,7 +194,6 @@ export const categories = [
   },
   {
     title: "Agent Interfaces & Generative UI",
-    wide: true,
     columns: [
       [
         ["OpenAI Apps SDK UI", "https://openai.github.io/apps-sdk-ui/"],
@@ -226,7 +221,6 @@ export const categories = [
   },
   {
     title: "Agent Memory & Context",
-    wide: true,
     columns: [
       [
         ["Mem0", "https://mem0.ai/"],
@@ -242,7 +236,6 @@ export const categories = [
   },
   {
     title: "Ambient Capture & Personal Context",
-    wide: true,
     columns: [
       [
         ["Screenpipe", "https://screenpi.pe/"],
@@ -314,7 +307,6 @@ export const categories = [
   },
   {
     title: "Design, Whiteboarding & Productivity",
-    wide: true,
     columns: [
       [
         ["Figma", "https://www.figma.com/"],
@@ -331,7 +323,6 @@ export const categories = [
   },
   {
     title: "General Developer Tools",
-    wide: true,
     columns: [
       [
         ["Dependabot", "https://github.com/features/security/software-supply-chain"],
@@ -349,7 +340,6 @@ export const categories = [
   },
   {
     title: "Evaluation, Security & Observability",
-    wide: true,
     columns: [
       [
         ["Opik", "https://www.comet.com/site/products/opik/"],
@@ -369,7 +359,6 @@ export const categories = [
   },
   {
     title: "Bonus",
-    wide: true,
     columns: [
       [
         ["Ornith-1", "https://github.com/ornith-ai/Ornith-1"],
@@ -381,7 +370,6 @@ export const categories = [
   },
   {
   "title": "Audio, Voice & Realtime",
-  "wide": true,
   "columns": [
     [
       ["MisoTTS", "https://misolabs.ai"],

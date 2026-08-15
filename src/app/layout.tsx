@@ -10,8 +10,8 @@ const geistSans = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Design Engineer Tools",
-  description: "A list of useful tools for web-focused design engineers; curated by Dheeraj.",
+  title: "AI Engineering Tools",
+  description: "A curated directory of tools for building with AI, maintained by Dheeraj.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
