@@ -78,7 +78,11 @@ export default function Home() {
   return (
     <div className="page">
       <header className="header">
-        <h1>AI Engineering Tools</h1>
+        <div className="brand">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/agentstack-logo.png" alt="" width="40" height="40" />
+          <h1>AI Engineering Tools</h1>
+        </div>
         <p>
           A list of useful tools for AI Engineers.
         </p>
