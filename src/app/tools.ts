@@ -27,7 +27,6 @@ export const categories = [
   },
   {
     title: "Coding Agents",
-    wide: true,
     columns: [
       [
         ["OpenAI Codex", "https://openai.com/codex/"],
@@ -37,14 +36,10 @@ export const categories = [
         ["Pi", "https://pi.dev"],
         ["Cline", "https://cline.bot/"],
         ["Cursor", "https://www.cursor.com/"],
-      ],
-      [
         ["MiMo Code", "https://github.com/XiaomiMiMo/MiMo-Code"],
         ["Grok Build", "https://github.com/xai-org/grok-build"],
         ["Gemini CLI", "https://github.com/google-gemini/gemini-cli"],
-        ["GitHub Copilot", "https://github.com/features/copilot"],
         ["Devin", "https://devin.ai/"],
-        ["Windsurf", "https://windsurf.com/"],
       ],
     ],
   },
@@ -64,6 +59,24 @@ export const categories = [
     ]
   },
   {
+    title: "Agent Interfaces & Generative UI",
+    columns: [
+      [
+        ["OpenAI Apps SDK UI", "https://openai.github.io/apps-sdk-ui/"],
+        ["OpenAI Widget Builder", "https://widgets.chatkit.studio"],
+        ["OpenUI", "https://www.openui.com/"],
+        ["CopilotKit", "https://docs.copilotkit.ai/"],
+        ["Open Generative UI", "https://github.com/CopilotKit/generative-ui"],
+        ["Vercel AI SDK UI", "https://ai-sdk.dev/docs/ai-sdk-ui"],
+        ["Vercel Chat SDK", "https://chat-sdk.dev/"],
+        ["Vercel json-render", "https://json-render.dev/"],
+        ["AG-UI Protocol", "https://ag-ui.com/"],
+        ["assistant-ui", "https://www.assistant-ui.com/"],
+        ["Open Design", "https://open-design.ai/"],
+      ],
+    ],
+  },
+  {
     title: "Agent Harnesses & Orchestration",
     columns: [
       [
@@ -81,6 +94,8 @@ export const categories = [
         ["Agency Agents", "https://github.com/msitarzewski/agency-agents"],
         ["Atlas Agents", "https://github.com/agulli/atlas-agents"],
         ["iii", "https://github.com/iii-hq/iii"],
+        ["Deep Agents", "https://github.com/langchain-ai/deepagents"],
+        ["Temporal", "https://temporal.io/"],
       ],
     ],
   },
@@ -96,6 +111,7 @@ export const categories = [
         ["gstack", "https://github.com/garrytan/gstack"],
         ["Superpowers", "https://github.com/obra/superpowers"],
         ["Ponytail", "https://github.com/DietrichGebert/ponytail"],
+        ["Caveman", "https://github.com/JuliusBrussee/caveman"],
         ["Agent Skills Standard", "https://agentskills.io/"],
         ["OpenAI Skills", "https://github.com/openai/skills"],
         ["Google Agent Skills", "https://github.com/google/skills"],
@@ -121,6 +137,29 @@ export const categories = [
         ["Humanizer", "https://github.com/blader/humanizer"],
         ["Designer Skills", "https://github.com/owl-listener/designer-skills"],
         ["OpenSEO Skills", "https://openseo.so/"],
+      ],
+    ],
+  },
+  {
+    title: "Evaluation, Security & Observability",
+    columns: [
+      [
+        ["Opik", "https://www.comet.com/site/products/opik/"],
+        ["Langfuse", "https://langfuse.com/"],
+        ["DeepEval", "https://deepeval.com/"],
+        ["Ragas", "https://docs.ragas.io/"],
+        ["Promptfoo", "https://www.promptfoo.dev/"],
+        ["Braintrust", "https://www.braintrust.dev/"],
+        ["Inspect AI", "https://inspect.aisi.org.uk/"],
+        ["Guardrails AI", "https://www.guardrailsai.com/"],
+        ["NeMo Guardrails", "https://github.com/NVIDIA/NeMo-Guardrails"],
+        ["Allama · security automation", "https://github.com/digitranslab/allama"],
+        ["Strix · autonomous pentesting", "https://www.strix.ai/"],
+        ["NVIDIA OpenShell", "https://build.nvidia.com/openshell"],
+        ["NVIDIA SkillSpector", "https://github.com/NVIDIA/SkillSpector"],
+        ["Snyk Agent Scan", "https://github.com/snyk/agent-scan"],
+        ["Pipelock", "https://github.com/luckyPipewrench/pipelock"],
+        ["ActionRail", "https://actionrail.ai/"],
       ],
     ],
   },
@@ -151,37 +190,6 @@ export const categories = [
     ],
   },
   {
-    title: "Local AI & Model Engineering Tools",
-    wide: true,
-    columns: [
-      [
-        ["LM Studio", "https://lmstudio.ai/"],
-        ["Ollama", "https://ollama.com/"],
-        ["oMLX", "https://omlx.ai/"],
-        ["Apple MLX", "https://opensource.apple.com/projects/mlx/"],
-        ["MLX-LM", "https://github.com/ml-explore/mlx-lm"],
-        ["Unsloth Studio", "https://github.com/unslothai/unsloth"],
-        ["AI Engineering Hub · Akshay Pachaar & Avi Chawla", "https://github.com/patchy631/ai-engineering-hub"],
-      ],
-      [
-        ["llama.cpp", "https://github.com/ggml-org/llama.cpp"],
-        ["vLLM", "https://vllm.ai/"],
-        ["SGLang", "https://github.com/sgl-project/sglang"],
-        ["Open WebUI", "https://openwebui.com/"],
-        ["Jan", "https://jan.ai/"],
-        ["vLLM-MLX", "https://github.com/waybarrios/vllm-mlx"],
-      ],
-    ],
-  },
-  {
-    title: "Agent Protocols & Interoperability",
-    columns: [[
-      ["Model Context Protocol", "https://modelcontextprotocol.io/"],
-      ["Agent2Agent Protocol", "https://a2a-protocol.org/latest/"],
-      ["Metorial", "https://metorial.com/"],
-    ]],
-  },
-  {
     title: "Document Parsing, OCR & Retrieval",
     columns: [
       [
@@ -199,19 +207,24 @@ export const categories = [
     ],
   },
   {
-    title: "Agent Interfaces & Generative UI",
+    title: "Local AI Stack",
     columns: [
       [
-        ["OpenAI Apps SDK UI", "https://openai.github.io/apps-sdk-ui/"],
-        ["OpenAI Widget Builder", "https://widgets.chatkit.studio"],
-        ["OpenUI", "https://www.openui.com/"],
-        ["CopilotKit", "https://docs.copilotkit.ai/"],
-        ["Vercel AI SDK UI", "https://ai-sdk.dev/docs/ai-sdk-ui"],
-        ["Vercel Chat SDK", "https://chat-sdk.dev/"],
-        ["Vercel json-render", "https://json-render.dev/"],
-        ["AG-UI Protocol", "https://ag-ui.com/"],
-        ["assistant-ui", "https://www.assistant-ui.com/"],
-        ["Open Design", "https://open-design.ai/"],
+        ["LM Studio", "https://lmstudio.ai/"],
+        ["Ollama", "https://ollama.com/"],
+        ["oMLX", "https://omlx.ai/"],
+        ["Apple MLX", "https://opensource.apple.com/projects/mlx/"],
+        ["MLX-LM", "https://github.com/ml-explore/mlx-lm"],
+        ["Unsloth Studio", "https://github.com/unslothai/unsloth"],
+        ["llama.cpp", "https://github.com/ggml-org/llama.cpp"],
+        ["vLLM", "https://vllm.ai/"],
+        ["SGLang", "https://github.com/sgl-project/sglang"],
+        ["Open WebUI", "https://openwebui.com/"],
+        ["Jan", "https://jan.ai/"],
+        ["vLLM-MLX", "https://github.com/waybarrios/vllm-mlx"],
+        ["EXO", "https://github.com/exo-explore/exo"],
+        ["BitNet", "https://github.com/microsoft/BitNet"],
+        ["LMCache", "https://github.com/LMCache/LMCache"],
       ],
     ],
   },
@@ -226,17 +239,14 @@ export const categories = [
     ]],
   },
   {
-    title: "Agent Memory & Context",
+    title: "Prompt Engineering & Emerging Models",
     columns: [
       [
-        ["Mem0", "https://mem0.ai/"],
-        ["Letta", "https://www.letta.com/"],
-        ["Zep", "https://www.getzep.com/product/agent-memory/"],
-        ["LangMem", "https://langchain-ai.github.io/langmem/"],
-        ["Supermemory", "https://supermemory.ai/"],
-        ["Cognee", "https://www.cognee.ai/"],
-        ["OpenViking", "https://github.com/volcengine/OpenViking"],
-        ["Agent File", "https://github.com/letta-ai/agent-file"],
+        ["Ornith-1", "https://github.com/ornith-ai/Ornith-1"],
+        ["Muse Glimmer", "https://developer.meta.com/ai/models/muse-glimmer"],
+        ["Prompt Engineering", "https://github.com/NirDiamant/Prompt_Engineering"],
+        ["Meta Prompt", "https://metaprompt.com/metaprompt"],
+        ["Leaked System Prompt", "https://github.com/asgeirtj/system_prompts_leaks"],
       ],
     ],
   },
@@ -265,15 +275,25 @@ export const categories = [
     ]],
   },
   {
-    title: "Knowledge-Graph Builders",
-    columns: [[
-      ["Graphiti", "https://github.com/getzep/graphiti"],
-      ["Neo4j LLM Knowledge Graph Builder", "https://neo4j.com/developer/genai-ecosystem/llm-graph-builder/"],
-    ]],
+    "title": "Audio, Voice & Realtime",
+    "columns": [
+      [
+        ["MisoTTS", "https://misolabs.ai"],
+        ["Fish Audio", "https://fish.audio/"],
+        ["ElevenLabs", "https://elevenlabs.io/"],
+        ["Chatterbox", "https://resemble.ai"],
+        ["Whisper.cpp", "https://github.com/ggml-org/whisper.cpp"],
+        ["Kokoro TTS", "https://github.com/hexgrad/kokoro"],
+        ["LiveKit Agents", "https://livekit.io"],
+        ["Deepgram", "https://deepgram.com/"],
+        ["AssemblyAI", "https://www.assemblyai.com/"],
+        ["Cartesia", "https://cartesia.ai/"],
+        ["PlayHT", "https://play.ht/"],
+      ]
+    ]
   },
   {
-    title: "Browser, Computer Use & Retrieval",
-    wide: true,
+    title: "Browser, Computer Use",
     columns: [
       [
         ["Browser Use", "https://browser-use.com/"],
@@ -282,8 +302,6 @@ export const categories = [
         ["AgentQL", "https://www.agentql.com/"],
         ["Browser Agent", "https://github.com/magnitudedev/browser-agent"],
         ["Browser Agent Template", "https://github.com/browser-use/browser-agent-template"],
-      ],
-      [
         ["Computer Use Agents", "https://github.com/trycua/cua"],
         ["Bytebot", "https://github.com/bytebot-ai/bytebot"],
         ["Cloudflare Computer", "https://github.com/cloudflare/computer"],
@@ -324,49 +342,45 @@ export const categories = [
     ],
   },
   {
-    title: "Evaluation, Security & Observability",
+    title: "Agent Memory & Context",
     columns: [
       [
-        ["Opik", "https://www.comet.com/site/products/opik/"],
-        ["Langfuse", "https://langfuse.com/"],
-        ["Arize Phoenix", "https://arize.com/docs/phoenix/"],
-        ["LangSmith", "https://www.langchain.com/langsmith"],
-        ["Shannon · AI pentester", "https://github.com/KeygraphHQ/shannon"],
-        ["Allama · security automation", "https://github.com/digitranslab/allama"],
-        ["Strix · autonomous pentesting", "https://www.strix.ai/"],
-        ["NVIDIA OpenShell", "https://build.nvidia.com/openshell"],
-        ["NVIDIA SkillSpector", "https://github.com/NVIDIA/SkillSpector"],
-        ["Snyk Agent Scan", "https://github.com/snyk/agent-scan"],
-        ["Pipelock", "https://github.com/luckyPipewrench/pipelock"],
-        ["ActionRail", "https://actionrail.ai/"],
+        ["Mem0", "https://mem0.ai/"],
+        ["Letta", "https://www.letta.com/"],
+        ["Zep", "https://www.getzep.com/product/agent-memory/"],
+        ["LangMem", "https://langchain-ai.github.io/langmem/"],
+        ["Supermemory", "https://supermemory.ai/"],
+        ["Cognee", "https://www.cognee.ai/"],
+        ["OpenViking", "https://github.com/volcengine/OpenViking"],
+        ["Agent File", "https://github.com/letta-ai/agent-file"],
+        ["AgentMemory", "https://github.com/rohitg00/agentmemory"],
       ],
     ],
   },
   {
-    title: "Bonus",
+    title: "Agent Tools & Connectors",
     columns: [
       [
-        ["Ornith-1", "https://github.com/ornith-ai/Ornith-1"],
-        ["Muse Glimmer", "https://developer.meta.com/ai/models/muse-glimmer"],
-        ["Prompt Engineering", "https://github.com/NirDiamant/Prompt_Engineering"],
-        ["Meta Prompt", "https://metaprompt.com/metaprompt"],
-      ],
-    ],
-  },
-  {
-  "title": "Audio, Voice & Realtime",
-  "columns": [
-    [
-      ["MisoTTS", "https://misolabs.ai"],
-      ["Fish Audio", "https://fish.audio/"],
-      ["ElevenLabs", "https://elevenlabs.io/"],
-      ["Chatterbox", "https://resemble.ai"],
-      ["Whisper.cpp", "https://github.com/ggml-org/whisper.cpp"],
-      ["Kokoro TTS", "https://github.com/hexgrad/kokoro"],
-      ["LiveKit Agents", "https://livekit.io"],
-
+      ["Composio", "https://composio.dev/"],
+      ["Metorial", "https://metorial.com/"],
+      ["OpenConnector", "https://github.com/oomol-lab/open-connector"],
+      ["Nango", "https://nango.dev/"],
+      ["Pipedream Connect", "https://pipedream.com/connect"],
+      ["Arcade", "https://www.arcade.dev/"],
+      ["ACI", "https://github.com/aipotheosis-labs/aci"],
+      ["Model Context Protocol", "https://modelcontextprotocol.io/"],
+      ["FastMCP", "https://gofastmcp.com/"],
+      ["Smithery", "https://smithery.ai/"],
+      ["Glama", "https://glama.ai/mcp"],
     ]
-  ]
-}
-
+  ],
+  },
+  {
+    title: "Knowledge-Graph Builders",
+    columns: [[
+      ["Graphiti", "https://github.com/getzep/graphiti"],
+      ["Neo4j LLM Knowledge Graph Builder", "https://neo4j.com/developer/genai-ecosystem/llm-graph-builder/"],
+      ["Memgraph", "https://memgraph.com/"],
+    ]],
+  }
 ] satisfies readonly Category[];
