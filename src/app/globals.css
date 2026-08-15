@@ -69,20 +69,8 @@ a {
   margin-top: var(--padding-y);
 }
 
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.5rem;
-}
-
-.brand-logo {
-  width: 2.5rem;
-  height: 2.5rem;
-  object-fit: contain;
-}
-
 .header h1 {
+  margin-bottom: 0.5rem;
   font-size: 2em;
   font-weight: 600;
 }
