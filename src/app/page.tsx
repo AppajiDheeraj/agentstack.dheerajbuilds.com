@@ -80,10 +80,7 @@ export default function Home() {
       <header className="header">
         <h1>AI Engineering Tools</h1>
         <p>
-          AI Engineering Tools is a curated directory of {toolCount} frameworks, agents, local model
-          runtimes, evaluation platforms, memory systems, skills, and developer utilities. Browse{" "}
-          {categories.length} focused categories to find the building blocks used to design, ship, and
-          operate modern AI products.
+          A list of useful tools for AI Engineers.
         </p>
       </header>
 
