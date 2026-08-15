@@ -1,6 +1,31 @@
 import ThemePreferences from "./theme-preferences";
 import { categories, type Tool } from "./tools";
 
+const toolCount = categories.reduce(
+  (total, category) => total + category.columns.reduce((count, column) => count + column.length, 0),
+  0,
+);
+
+function categoryId(title: string) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+}
+
+function logoUrl(url: string) {
+  const { hostname, pathname } = new URL(url);
+  const path = pathname.split("/").filter(Boolean);
+
+  if (hostname.endsWith(".github.io")) {
+    return `https://github.com/${encodeURIComponent(hostname.split(".")[0])}.png?size=32`;
+  }
+
+  return hostname === "github.com" &&
+    path.length > 1 &&
+    path[0] !== "features" &&
+    path[0] !== "marketplace"
+    ? `https://github.com/${encodeURIComponent(path[0])}.png?size=32`
+    : `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(`https://${hostname}`)}&sz=32`;
+}
+
 function ExternalIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -16,8 +41,10 @@ function ToolLink({ tool: [name, url] }: { tool: Tool }) {
         {/* The reference also resolves each site's live favicon at runtime. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(url)}&sz=32`}
+          src={logoUrl(url)}
           alt=""
+          width="32"
+          height="32"
           loading="lazy"
           decoding="async"
           fetchPriority="low"
@@ -30,16 +57,44 @@ function ToolLink({ tool: [name, url] }: { tool: Tool }) {
 }
 
 export default function Home() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "AI Engineering Tools",
+    description: `A curated directory of ${toolCount} tools for building, shipping, and operating AI products.`,
+    url: "https://agentstack.dheerajbuilds.com/",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: toolCount,
+      itemListElement: categories.map((category, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: category.title,
+        url: `https://agentstack.dheerajbuilds.com/#${categoryId(category.title)}`,
+      })),
+    },
+  };
+
   return (
     <div className="page">
       <header className="header">
         <h1>AI Engineering Tools</h1>
-        <p>A curated directory of tools for building with AI.</p>
+        <p>
+          AI Engineering Tools is a curated directory of {toolCount} frameworks, agents, local model
+          runtimes, evaluation platforms, memory systems, skills, and developer utilities. Browse{" "}
+          {categories.length} focused categories to find the building blocks used to design, ship, and
+          operate modern AI products.
+        </p>
       </header>
 
       <main className="grid">
         {categories.map((category) => (
-          <section className="category" data-wide={category.wide || undefined} key={category.title}>
+          <section
+            className="category"
+            data-wide={category.wide || undefined}
+            id={categoryId(category.title)}
+            key={category.title}
+          >
             <h2>{category.title}</h2>
             {category.columns.map((column, index) => (
               <div className="column" key={index}>
@@ -67,6 +122,10 @@ export default function Home() {
         </div>
         <ThemePreferences />
       </footer>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
+      />
     </div>
   );
 }

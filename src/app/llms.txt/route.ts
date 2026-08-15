@@ -14,7 +14,9 @@ export function GET() {
   return new Response([
     "# AI Engineering Tools",
     "",
-    "> A curated directory of tools for building with AI.",
+    "> A maintained directory of frameworks, agents, local model runtimes, evaluation platforms, memory systems, skills, and utilities for building AI products.",
+    "",
+    "Canonical site: https://agentstack.dheerajbuilds.com/",
     "",
     ...sections,
   ].join("\n"), {
