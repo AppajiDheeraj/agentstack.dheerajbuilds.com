@@ -149,6 +149,7 @@ export const categories = [
         ["DeepEval", "https://deepeval.com/"],
         ["Ragas", "https://docs.ragas.io/"],
         ["Promptfoo", "https://www.promptfoo.dev/"],
+        ["Agent QA", "https://github.com/vostride/agent-qa"],
         ["Braintrust", "https://www.braintrust.dev/"],
         ["Inspect AI", "https://inspect.aisi.org.uk/"],
         ["Guardrails AI", "https://www.guardrailsai.com/"],
