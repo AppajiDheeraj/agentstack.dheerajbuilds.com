@@ -147,6 +147,7 @@ export const categories = [
         ["Opik", "https://www.comet.com/site/products/opik/"],
         ["Langfuse", "https://langfuse.com/"],
         ["DeepEval", "https://deepeval.com/"],
+        ["Agent QA", "https://github.com/vostride/agent-qa"],
         ["Ragas", "https://docs.ragas.io/"],
         ["Promptfoo", "https://www.promptfoo.dev/"],
         ["Braintrust", "https://www.braintrust.dev/"],
